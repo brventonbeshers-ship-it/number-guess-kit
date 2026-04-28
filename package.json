@@ -1,0 +1,31 @@
+{
+  "name": "number-guess-kit",
+  "version": "0.1.0",
+  "description": "Number guessing game — TypeScript helper kit for the Stacks mainnet contract",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p .",
+    "example": "tsx examples/basic.ts",
+    "lint": "echo 'no linter configured'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brventonbeshers-ship-it/number-guess-kit.git"
+  },
+  "keywords": [
+    "stacks",
+    "clarity",
+    "toolkit",
+    "typescript",
+    "web3",
+    "dapp"
+  ],
+  "author": "brventonbeshers",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/brventonbeshers-ship-it/number-guess-kit/issues"
+  },
+  "homepage": "https://github.com/brventonbeshers-ship-it/number-guess-kit#readme"
+}
